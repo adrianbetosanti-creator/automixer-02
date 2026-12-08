@@ -1,0 +1,4 @@
+# AUTOMIXER 0.2 alpha6
+Crear un repositorio nuevo (automixer-02) para no modificar 0.1. Subir el contenido de esta carpeta a la raíz, conservando Source y Tests. Crear .github/workflows/build.yml con el contenido incluido si no se carga automáticamente. En Actions ejecutar Compilar AUTOMIXER 0.2 experimental. Descargar los artefactos solo si los trabajos terminan correctamente. No desactivar Gatekeeper ni subir música. La biblioteca de 0.2 es independiente: library-v02.sqlite. Importar de nuevo una carpeta pequeña.
+
+Pruebas iniciales: importar 10 pistas, analizar, comprobar BPM, cerrar y reabrir, iniciar AutoMix con una pista analizada, observar al menos tres transiciones, detener, cambiar tema. Después ampliar a 100 y 1000 pistas. No usar en una fiesta hasta validar estabilidad. No hay sincronización de beats ni ajuste de tempo. Compilación completa pendiente; pruebas independientes C++ ejecutadas en Linux.
